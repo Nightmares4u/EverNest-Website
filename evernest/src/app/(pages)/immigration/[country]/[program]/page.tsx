@@ -12,6 +12,14 @@ import { buildMetadata, getMetaDescription } from "@/lib/metadata"
 import { buildBreadcrumbSchema } from "@/lib/schema"
 import { JsonLd } from "@/components/shared/JsonLd"
 
+/**
+ * Several program names already end in "Program" ("Provincial Nominee
+ * Program"), and the title, H1 and CTA copy all append the word again —
+ * which rendered "Provincial Nominee Program Program". Strip the trailing
+ * word so the suffix is added exactly once.
+ */
+const programLabel = (name: string) => name.replace(/\s+Program$/i, "")
+
 export async function generateMetadata({
   params,
 }: {
@@ -31,7 +39,7 @@ export async function generateMetadata({
   }
 
   return buildMetadata({
-    title: `${programData.name} Program`,
+    title: `${programLabel(programData.name)} Program`,
     description: getMetaDescription(programData.heroDesc),
     path: `/immigration/${resolvedParams.country}/${resolvedParams.program}`,
     keywords: [programData.name, `${programData.country} immigration`, "EverNest Consultants"],
@@ -68,7 +76,7 @@ export default function ImmigrationProgramPage({ params }: { params: Promise<{ c
         eyebrow={`${programData.country} Immigration`}
         icon={<Briefcase className="h-7 w-7" />}
         backLink={{ href: "/immigration", label: "Back to all immigration pathways" }}
-        title={<>{programData.name} <span className="text-brand-red">Program</span></>}
+        title={<>{programLabel(programData.name)} <span className="text-brand-red">Program</span></>}
         subtitle={programData.heroDesc}
         chips={programData.benefits.slice(0, 4)}
         stats={programData.stats}
@@ -161,7 +169,7 @@ export default function ImmigrationProgramPage({ params }: { params: Promise<{ c
               <div className="sticky top-28 bg-white rounded-2xl p-8 border border-border-subtle shadow-card">
                 <h3 className="text-2xl font-display font-bold text-brand-blue mb-4">Check Your Eligibility</h3>
                 <p className="text-foreground/70 mb-8">
-                  Speak with our immigration specialists to find out if you qualify for the {programData.name} program.
+                  Speak with our immigration specialists to find out if you qualify for the {programLabel(programData.name)} program.
                 </p>
                 <div className="space-y-4">
                   <Button asChild className="w-full" size="lg">

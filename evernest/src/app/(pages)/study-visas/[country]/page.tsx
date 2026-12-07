@@ -31,8 +31,9 @@ export async function generateMetadata({
 
   return buildMetadata({
     // Kept short: the layout appends " | EverNest Consultants", and Google
-    // truncates around 60 characters.
-    title: `Study in ${pageData.name} from Pakistan`,
+    // truncates around 60 characters. Long country names need metaTitle to
+    // stay inside that budget.
+    title: pageData.metaTitle ?? `Study in ${pageData.name} from Pakistan`,
     description: pageData.metaDescription ?? getMetaDescription(pageData.heroDesc),
     path: `/study-visas/${resolvedParams.country.toLowerCase()}`,
     keywords: [

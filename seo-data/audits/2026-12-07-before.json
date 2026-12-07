@@ -1,0 +1,14 @@
+{
+  "base": "http://localhost:3900",
+  "urlsChecked": 48,
+  "errorCount": 0,
+  "warningCount": 1,
+  "errors": [],
+  "warnings": [
+    {
+      "url": "https://www.evernestconsultants.com/study-visas/uae",
+      "check": "title-length",
+      "detail": "66 chars (aim 15-65): \"Study in United Arab Emirates from Pakistan | EverNest Consultants\""
+    }
+  ]
+}

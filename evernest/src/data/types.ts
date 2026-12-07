@@ -39,6 +39,12 @@ export interface StudyVisaCountryData {
    * heroDesc, which reads as body prose and earns very few clicks.
    */
   metaDescription?: string;
+  /**
+   * Overrides the generated "Study in {name} from Pakistan" page title.
+   * Needed where the full country name pushes the title past the ~65
+   * characters Google renders — e.g. "United Arab Emirates" vs "the UAE".
+   */
+  metaTitle?: string;
   homepageImage?: string;
   sectionBackgroundImage?: string;
   imageAlt?: string;

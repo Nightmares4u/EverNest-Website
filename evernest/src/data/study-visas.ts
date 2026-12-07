@@ -83,6 +83,16 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
       "Spring Intake (February/March) – limited programs",
       "Early planning is strongly recommended for Pakistani students intending to study in Italy for Pakistani students, especially for visa timelines."
     ],
+    costs: [
+      {
+        title: "Tuition Fees",
+        desc: "PKR 800,000 – 1,800,000 per year, varying by university and program."
+      },
+      {
+        title: "Living Costs",
+        desc: "PKR 180,000 – 280,000 per month, depending on city and accommodation."
+      }
+    ],
     whyEvernest: {
       title: "How EverNest Consultants Can Help",
       desc: "Planning to study in Italy? Get expert guidance and reliable support from EverNest Consultants to start your journey with confidence. EverNest Consultants supports students planning to study in Italy with clear, structured guidance at every stage. We have years of experience as study abroad consultants in Karachi, and as Italy study visa consultants in Karachi, helping students with university choices, application submissions, and comprehensive visa document preparation while providing guidance on accuracy and process compliance."
@@ -460,6 +470,7 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
   },
   uae: {
     name: "United Arab Emirates",
+    metaTitle: "Study in the UAE from Pakistan",
     metaDescription:
       "Study in the UAE from Pakistan — English-taught degrees in Dubai and Abu Dhabi, 15–20 hours a week work rights, and Golden Visa pathways.",
     heroDesc: "The United Arab Emirates (UAE) has become a top destination for globally recognized education, accompanied by cultural proximity and modern amenities, for most Pakistani students. With reasonable tuition, the Emirates also has excellent universities and offers a Muslim-friendly atmosphere. With such a wide array of amenities, the country provides a good combination of education and lifestyle. To ensure a seamless transition with minimum hassle for your admission, visa, and post-arrival travel, EverNest Consultants works with trusted immigration and education experts.",
@@ -643,6 +654,16 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
       "Winter Intake (January) – Second-most popular, offering many courses",
       "Spring/Summer Intake (May/June) – Limited programs, often diplomas or short-term courses"
     ],
+    costs: [
+      {
+        title: "Tuition Fees",
+        desc: "PKR 1,800,000 – 3,500,000 per year, varying by university and program."
+      },
+      {
+        title: "Living Costs",
+        desc: "PKR 220,000 – 350,000 per month, depending on city and accommodation."
+      }
+    ],
     workDuringStudies: "International Students can work in Canada for up to 24 hours per week, and work in Canada full-time during their semester breaks.",
     postStudy: "Canada also offers PGWP, which is a post-graduation Work Permit, that allows graduates from Canadian Universities to search for jobs and work in Canada for up to 3 years after completing their degree.",
     visaProcessTitle: "Visa Process",
@@ -822,6 +843,16 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
       "Fall Intake (September / October): Largest intake with the highest number of courses and universities available, which makes it the best time for scholarships and funding opportunities. Applications open 1 year in advance. It is ideal for undergraduate and postgraduate students.",
       "Winter Intake (January / February): A great option if you miss September intake. Many Master’s programs and some Bachelor’s degrees are available. Applications open around June–September of the previous year",
       "Summer Intake (April / May Intake): Limited universities, mostly offering business, IT, and short courses. Applications usually open around September–December."
+    ],
+    costs: [
+      {
+        title: "Tuition Fees",
+        desc: "PKR 2,500,000 – 5,000,000 per year, varying by university and program."
+      },
+      {
+        title: "Living Costs",
+        desc: "PKR 250,000 – 400,000 per month, depending on city and accommodation."
+      }
     ],
     postStudy: "With the UK Graduate Route, also known as the UK Post Study Work Visa, international students can stay and work in the UK for up to 2 years.",
     faq: [
