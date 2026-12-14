@@ -114,6 +114,8 @@ export const immigrationData: Record<string, ImmigrationCountryData> = {
   },
   "european-union": {
     name: "European Union",
+    metaDescription:
+      "EU immigration from Pakistan: the German EU Blue Card, Spain’s Entrepreneur Visa, Italy’s Elective Residency and France’s Talent Passport. Book a consultation.",
     heroTitle: "European Union Immigration",
     heroDesc: "Explore premier immigration opportunities across the European Union. From fast-track skilled worker programs to entrepreneur visas and elective residency, the EU offers diverse pathways for professionals, investors, and retirees seeking a high quality of life.",
     whyImmigrate: {
@@ -198,6 +200,8 @@ export const immigrationData: Record<string, ImmigrationCountryData> = {
   },
   "new-zealand": {
     name: "New Zealand",
+    metaDescription:
+      "New Zealand immigration from Pakistan: Skilled Migrant Category residency, Green List fast-track pathways, and the Entrepreneur Work Visa. Book a consultation.",
     heroTitle: "New Zealand Immigration",
     heroDesc: "New Zealand offers a balanced lifestyle, a strong economy, and welcoming communities. Our immigration consultants assist professionals and entrepreneurs in finding the best pathways to live, work, and thrive in New Zealand.",
     programsTitle: "New Zealand Immigration Pathways",

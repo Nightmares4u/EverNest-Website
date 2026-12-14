@@ -93,6 +93,8 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
         desc: "PKR 180,000 – 280,000 per month, depending on city and accommodation."
       }
     ],
+    workDuringStudies: "As a student, you will get the right to work part-time based on the student residence regulations.",
+    postStudy: "Students may extend their stay in Italy after graduation to search for employment, helping them transition into the European job market.",
     whyEvernest: {
       title: "How EverNest Consultants Can Help",
       desc: "Planning to study in Italy? Get expert guidance and reliable support from EverNest Consultants to start your journey with confidence. EverNest Consultants supports students planning to study in Italy with clear, structured guidance at every stage. We have years of experience as study abroad consultants in Karachi, and as Italy study visa consultants in Karachi, helping students with university choices, application submissions, and comprehensive visa document preparation while providing guidance on accuracy and process compliance."
@@ -854,6 +856,7 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
         desc: "PKR 250,000 – 400,000 per month, depending on city and accommodation."
       }
     ],
+    workDuringStudies: "Depending on the visa policy, students can work full-time during the breaks and part-time during the terms.",
     postStudy: "With the UK Graduate Route, also known as the UK Post Study Work Visa, international students can stay and work in the UK for up to 2 years.",
     faq: [
       {
@@ -1496,6 +1499,16 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
       "February Intake (Autumn) – Most common intake, with the highest number of courses, admissions and scholarships",
       "July Intake (Winter) – Second most popular option, wide number of courses available",
       "November Intake (Spring/summer) – Limited programs"
+    ],
+    costs: [
+      {
+        title: "Tuition Fees",
+        desc: "PKR 3,500,000 – 6,000,000 per year, varying by university and program."
+      },
+      {
+        title: "Living Costs",
+        desc: "PKR 300,000 – 450,000 per month, depending on city and accommodation."
+      }
     ],
     workDuringStudies: "Australia's Student Visa (subclass 500) holders can apply for Australia’s work visa, often staying and working for years after their graduation.",
     postStudy: "Australia boasts some of the highest wages in the world. Holders of the subclass 500 visa can transition to robust work-visa pathways.",

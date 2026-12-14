@@ -46,7 +46,7 @@ export async function generateMetadata({
     // "Immigration Consultants in Pakistan", which made the tag redundant and
     // pushed it past the ~60 characters Google renders.
     title: `${pageData.name} Immigration from Pakistan`,
-    description: getMetaDescription(pageData.heroDesc),
+    description: pageData.metaDescription ?? getMetaDescription(pageData.heroDesc),
     path: `/immigration/${resolvedParams.country.toLowerCase()}`,
     keywords: [
       `${pageData.name} immigration from Pakistan`,

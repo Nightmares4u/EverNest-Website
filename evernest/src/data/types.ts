@@ -90,6 +90,13 @@ export interface ImmigrationCountryData {
   name: string;
   heroTitle: string;
   heroDesc: string;
+  /**
+   * Purpose-written search snippet, mirroring the study-visa equivalent.
+   * Falls back to the first sentence of heroDesc, which on several country
+   * pages is a short scene-setting line that wastes most of the ~160
+   * characters Google renders.
+   */
+  metaDescription?: string;
   whyImmigrate?: ImmigrationWhyImmigrateBlock;
   programsTitle?: string;
   programsDesc?: string;
