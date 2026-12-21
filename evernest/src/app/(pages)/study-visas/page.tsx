@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ...buildMetadata({
     title: "Study Visa Consultants in Pakistan",
     description:
-      "Explore study destinations and get support with university applications, documents and student visa preparation. Book a profile-based consultation.",
+      "Study visa support for Pakistani students across 18 destinations including the UK, Canada, Australia, Germany, Italy and Ireland. Free profile evaluation.",
     path: "/study-visas",
     keywords: [
       "study visa consultants in Pakistan",

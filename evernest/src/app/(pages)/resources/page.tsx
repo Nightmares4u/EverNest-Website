@@ -7,9 +7,9 @@ import { CinematicPageHero } from "@/components/shared/CinematicPageHero"
 import { buildMetadata } from "@/lib/metadata"
 
 export const metadata: Metadata = buildMetadata({
-  title: "Resources",
+  title: "Study Abroad Guides & Visa Resources",
   description:
-    "Read study abroad, visa interview, and country comparison resources from EverNest Consultants.",
+    "Study abroad guides for Pakistani students: visa interview preparation, country comparison by cost and work rights, and the UK January 2027 intake.",
   path: "/resources",
   keywords: ["study abroad guides", "visa interview guide", "country comparison", "EverNest Consultants resources"],
 })

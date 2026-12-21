@@ -191,7 +191,7 @@ const pageData = {
 export const metadata: Metadata = buildMetadata({
   title: "Canada Immigration Consultants in Pakistan",
   description:
-    "Explore Canada PR pathways, Express Entry eligibility, PNP options, and profile preparation support with EverNest Consultants.",
+    "Canada PR from Pakistan through Express Entry: CRS scoring, Federal Skilled Worker, Skilled Trades, Canadian Experience Class and Provincial Nominee routes.",
   path: "/immigration/express-entry",
   keywords: ["Canada immigration consultants in Pakistan", "Express Entry", "Canada PR", "EverNest Consultants", "Canadian immigration"],
 })

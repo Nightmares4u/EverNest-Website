@@ -13,7 +13,7 @@ import { JsonLd } from "@/components/shared/JsonLd"
 export const metadata: Metadata = buildMetadata({
   title: "Institutional Network & Credentials",
   description:
-    "Explore the university and institutional network behind EverNest Consultants' study-abroad pathways, admissions support, and student placements.",
+    "EverNest Consultants is British Council certified, with 500+ institutional partnerships across Canada, the UK, the USA, Germany, Italy and Malaysia.",
   path: "/about/credentials",
   keywords: [
     "EverNest institutional network",

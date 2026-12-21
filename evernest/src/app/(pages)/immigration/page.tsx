@@ -12,9 +12,9 @@ import type { ImmigrationProgramData } from "@/data/types"
 import { buildMetadata, getFirstSentence } from "@/lib/metadata"
 
 export const metadata: Metadata = buildMetadata({
-  title: "Immigration Pathways",
+  title: "Immigration Consultants in Pakistan",
   description:
-    "Explore immigration pathways, country-specific guidance, and work permit options with EverNest Consultants.",
+    "Permanent residence, skilled migration and work permit routes for Australia, the EU, New Zealand, the UK and the United States. Book a free consultation.",
   path: "/immigration",
   keywords: ["Immigration pathways", "work permits", "immigration consultants in Pakistan", "EverNest Consultants"],
 })
