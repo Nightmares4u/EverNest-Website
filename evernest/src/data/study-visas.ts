@@ -788,6 +788,7 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
   },
   "united-kingdom": {
     name: "United Kingdom",
+    metaTitle: "Study in the UK from Pakistan",
     metaDescription:
       "Study in the UK from Pakistan — CAS and TB test support, the 2-year Graduate Route work visa, and IELTS 6.0–6.5 entry requirements.",
     heroDesc: "The United Kingdom accommodates some of the most prestigious universities found anywhere in the world. It is a top ranked study destination for students looking for a bright future. With its world class programs, UK is a top choice for international students opting for a Study Visa. With a strong focus on research opportunities and career growth, the UK Student Visa (previously known as Tier 4) delivers you with internationally recognized degrees, valued by employers anywhere in the world.",
@@ -858,6 +859,17 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
     ],
     workDuringStudies: "Depending on the visa policy, students can work full-time during the breaks and part-time during the terms.",
     postStudy: "With the UK Graduate Route, also known as the UK Post Study Work Visa, international students can stay and work in the UK for up to 2 years.",
+    whyEvernest: {
+      title: "Why Choose EverNest Consultants?",
+      desc: "EverNest Consultants supports UK applicants from the first shortlist through to departure:",
+      points: [
+        "University and course shortlisting against your grades and budget",
+        "Application filing and Statement of Purpose preparation",
+        "CAS, financial evidence, TB test and IHS documentation support",
+        "Visa file preparation through licensed immigration experts",
+        "Pre-departure briefings and accommodation guidance"
+      ]
+    },
     faq: [
       {
         q: "What IELTS score do I need for a UK student visa?",
@@ -1837,6 +1849,7 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
   },
   usa: {
     name: "USA",
+    metaTitle: "Study in the USA from Pakistan",
     metaDescription:
       "Study in the USA from Pakistan — F-1 student visa support, OPT work authorisation, and admission to top-ranked American universities.",
     heroDesc: "The United States is the land of opportunity where people fulfil their dreams for a better standard of living. To start this journey of securing desired peace in your life, you can start the long journey by securing an American degree from a top institution. You can enroll in the graduate, undergraduate, or any other professional program, based on your preferences.",
@@ -1908,6 +1921,7 @@ export const studyVisasData: Record<string, StudyVisaCountryData> = {
       "Summer Intake: April/May/June"
     ],
     workDuringStudies: "Yes. On an F-1 visa, you can work 20 hours per week on-campus. If you're off-campus, you are eligible to work under curricular practical training or optional practical training.",
+    postStudy: "Graduates build on their degree through Optional Practical Training (OPT), the work authorisation available to F-1 students, which opens access to global job markets.",
     whyEvernest: {
       title: "Why Choose EverNest?",
       desc: "There are hundreds and thousands of people applying to study in the USA. What makes you different? The answer is, you have EverNest. Here are some of the services we offer.",

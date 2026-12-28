@@ -257,7 +257,7 @@ export default function StudyVisaConsultantsKarachiPage() {
               {/* Counselling team */}
               <div>
                 <h2 className="text-3xl font-display font-bold text-brand-blue mb-3">
-                  Meet Your Counselling Team
+                  What our Karachi counselling team handles
                 </h2>
                 <p className="text-foreground/70 mb-6 leading-relaxed">
                   The Karachi team handles profile evaluation, university and course
