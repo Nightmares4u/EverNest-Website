@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-29",
   "site": "https://www.evernestconsultants.com/",
   "windows": {
     "last_28_days": {
-      "start": "2026-11-23",
-      "end": "2026-12-21",
+      "start": "2026-12-01",
+      "end": "2026-12-29",
       "totals": {
-        "clicks": 18,
-        "impressions": 514,
-        "ctr": 0.03501945525291829,
-        "position": 24.762645914396888
+        "clicks": 17,
+        "impressions": 481,
+        "ctr": 0.035343035343035345,
+        "position": 22.224532224532226
       },
       "top_queries": [
         {
           "keys": [
             "evernest consultants"
           ],
-          "clicks": 7,
-          "impressions": 50,
-          "ctr": 0.14,
-          "position": 1.26
+          "clicks": 8,
+          "impressions": 43,
+          "ctr": 0.18604651162790697,
+          "position": 1.2790697674418605
         },
         {
           "keys": [
             "evernest"
           ],
           "clicks": 1,
-          "impressions": 18,
-          "ctr": 0.05555555555555555,
-          "position": 2.833333333333333
+          "impressions": 7,
+          "ctr": 0.14285714285714285,
+          "position": 2.2857142857142856
         },
         {
           "keys": [
@@ -47,6 +47,42 @@
           "impressions": 1,
           "ctr": 0,
           "position": 61
+        },
+        {
+          "keys": [
+            "aboard evaluation near me"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "keys": [
+            "absent nest near me"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "keys": [
+            "absorbed consul near me"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "keys": [
+            "address"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 3
         },
         {
           "keys": [
@@ -71,18 +107,27 @@
             "best immigration consultant in karachi"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 1,
           "ctr": 0,
-          "position": 62.333333333333336
+          "position": 57
         },
         {
           "keys": [
             "best study abroad consultants in karachi"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 66
+          "position": 65.66666666666667
+        },
+        {
+          "keys": [
+            "canada consultant pakistan"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 91
         },
         {
           "keys": [
@@ -98,9 +143,9 @@
             "consultancy in karachi"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 55
+          "position": 54
         },
         {
           "keys": [
@@ -113,39 +158,30 @@
         },
         {
           "keys": [
-            "consultant for germany in lahore"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 30
-        },
-        {
-          "keys": [
             "consultant in karachi"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 5,
           "ctr": 0,
-          "position": 57.57142857142857
+          "position": 57.8
         },
         {
           "keys": [
             "consultant karachi"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 61
+          "position": 62
         },
         {
           "keys": [
             "consultants in karachi"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 1,
           "ctr": 0,
-          "position": 51
+          "position": 50
         },
         {
           "keys": [
@@ -155,15 +191,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 59
-        },
-        {
-          "keys": [
-            "cyprus study visa price in pakistan"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 55
         },
         {
           "keys": [
@@ -185,15 +212,6 @@
         },
         {
           "keys": [
-            "ducation consultants in karachi"
-          ],
-          "clicks": 0,
-          "impressions": 3,
-          "ctr": 0,
-          "position": 79.33333333333333
-        },
-        {
-          "keys": [
             "education consultant in karachi"
           ],
           "clicks": 0,
@@ -206,36 +224,18 @@
             "education consultants in karachi"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 1,
           "ctr": 0,
           "position": 83
         },
         {
           "keys": [
-            "evanescent consistency near me"
+            "evanescent accent near me"
           ],
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 3
-        },
-        {
-          "keys": [
-            "evanescent contingency near me"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 2
-        },
-        {
-          "keys": [
-            "evanescent headquarters near me"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 8
+          "position": 9
         }
       ],
       "top_pages": [
@@ -243,64 +243,91 @@
           "keys": [
             "https://www.evernestconsultants.com/"
           ],
-          "clicks": 11,
-          "impressions": 202,
-          "ctr": 0.054455445544554455,
-          "position": 9.386138613861386
+          "clicks": 9,
+          "impressions": 158,
+          "ctr": 0.056962025316455694,
+          "position": 8.246835443037975
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/about/sir-raza"
           ],
-          "clicks": 2,
-          "impressions": 7,
-          "ctr": 0.2857142857142857,
-          "position": 9
-        },
-        {
-          "keys": [
-            "https://www.evernestconsultants.com/contact"
-          ],
-          "clicks": 2,
-          "impressions": 124,
-          "ctr": 0.016129032258064516,
-          "position": 11.596774193548388
+          "clicks": 1,
+          "impressions": 6,
+          "ctr": 0.16666666666666666,
+          "position": 10.333333333333334
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/b2b-partnerships"
           ],
           "clicks": 1,
-          "impressions": 11,
-          "ctr": 0.09090909090909091,
-          "position": 19.90909090909091
+          "impressions": 12,
+          "ctr": 0.08333333333333333,
+          "position": 21.166666666666668
+        },
+        {
+          "keys": [
+            "https://www.evernestconsultants.com/contact"
+          ],
+          "clicks": 1,
+          "impressions": 114,
+          "ctr": 0.008771929824561403,
+          "position": 13.114035087719298
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/privacy-policy"
           ],
           "clicks": 1,
-          "impressions": 4,
-          "ctr": 0.25,
-          "position": 3.75
+          "impressions": 7,
+          "ctr": 0.14285714285714285,
+          "position": 5
+        },
+        {
+          "keys": [
+            "https://www.evernestconsultants.com/study-visa-consultants-karachi"
+          ],
+          "clicks": 1,
+          "impressions": 117,
+          "ctr": 0.008547008547008548,
+          "position": 33.26495726495727
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas/canada"
           ],
           "clicks": 1,
-          "impressions": 6,
-          "ctr": 0.16666666666666666,
-          "position": 26.166666666666668
+          "impressions": 5,
+          "ctr": 0.2,
+          "position": 22.8
+        },
+        {
+          "keys": [
+            "https://www.evernestconsultants.com/study-visas/georgia"
+          ],
+          "clicks": 1,
+          "impressions": 15,
+          "ctr": 0.06666666666666667,
+          "position": 16.866666666666667
+        },
+        {
+          "keys": [
+            "https://www.evernestconsultants.com/success-stories"
+          ],
+          "clicks": 1,
+          "impressions": 36,
+          "ctr": 0.027777777777777776,
+          "position": 13
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/about/credentials"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 8
+          "position": 83
         },
         {
           "keys": [
@@ -309,61 +336,61 @@
           "clicks": 0,
           "impressions": 7,
           "ctr": 0,
-          "position": 7.857142857142857
+          "position": 6.285714285714286
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/immigration/european-union"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 8
+          "position": 8.333333333333332
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/immigration/express-entry"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 14,
           "ctr": 0,
-          "position": 23.666666666666668
+          "position": 35.92857142857143
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/immigration/j1"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 54
+          "position": 84
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/immigration/new-zealand"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 1,
           "ctr": 0,
-          "position": 14.666666666666666
+          "position": 9
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/immigration/united-states"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 6,
           "ctr": 0,
-          "position": 22.8
+          "position": 24
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/resources"
           ],
           "clicks": 0,
-          "impressions": 17,
+          "impressions": 6,
           "ctr": 0,
-          "position": 19.11764705882353
+          "position": 22.5
         },
         {
           "keys": [
@@ -376,66 +403,48 @@
         },
         {
           "keys": [
-            "https://www.evernestconsultants.com/study-visa-consultants-karachi"
-          ],
-          "clicks": 0,
-          "impressions": 140,
-          "ctr": 0,
-          "position": 38.97857142857143
-        },
-        {
-          "keys": [
             "https://www.evernestconsultants.com/study-visa-consultants-lahore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 3
+          "position": 2
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas"
           ],
           "clicks": 0,
-          "impressions": 34,
+          "impressions": 18,
           "ctr": 0,
-          "position": 15.705882352941176
+          "position": 18.38888888888889
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas/cyprus"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 32.8
+          "position": 38.25
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas/france"
           ],
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 11,
           "ctr": 0,
-          "position": 48.46666666666667
-        },
-        {
-          "keys": [
-            "https://www.evernestconsultants.com/study-visas/georgia"
-          ],
-          "clicks": 0,
-          "impressions": 13,
-          "ctr": 0,
-          "position": 15.692307692307692
+          "position": 58.63636363636363
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas/germany"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 9,
           "ctr": 0,
-          "position": 24.2
+          "position": 25.11111111111111
         },
         {
           "keys": [
@@ -444,7 +453,7 @@
           "clicks": 0,
           "impressions": 13,
           "ctr": 0,
-          "position": 42.76923076923077
+          "position": 44.61538461538461
         },
         {
           "keys": [
@@ -454,63 +463,45 @@
           "impressions": 2,
           "ctr": 0,
           "position": 41.5
-        },
-        {
-          "keys": [
-            "https://www.evernestconsultants.com/study-visas/united-kingdom"
-          ],
-          "clicks": 0,
-          "impressions": 8,
-          "ctr": 0,
-          "position": 74
         }
       ]
     },
     "last_90_days": {
-      "start": "2026-09-22",
-      "end": "2026-12-21",
+      "start": "2026-09-30",
+      "end": "2026-12-29",
       "totals": {
-        "clicks": 79,
-        "impressions": 6790,
-        "ctr": 0.011634756995581738,
-        "position": 9.450662739322533
+        "clicks": 77,
+        "impressions": 6556,
+        "ctr": 0.01174496644295302,
+        "position": 9.7225442342892
       },
       "top_queries": [
         {
           "keys": [
             "evernest consultants"
           ],
-          "clicks": 34,
+          "clicks": 33,
           "impressions": 214,
-          "ctr": 0.1588785046728972,
-          "position": 1.5654205607476634
+          "ctr": 0.1542056074766355,
+          "position": 1.5233644859813085
         },
         {
           "keys": [
             "evernest"
           ],
           "clicks": 2,
-          "impressions": 60,
-          "ctr": 0.03333333333333333,
-          "position": 4.133333333333333
+          "impressions": 58,
+          "ctr": 0.034482758620689655,
+          "position": 4.120689655172414
         },
         {
           "keys": [
             "study in canada from pakistan"
           ],
           "clicks": 1,
-          "impressions": 4,
-          "ctr": 0.25,
-          "position": 72.5
-        },
-        {
-          "keys": [
-            "01277 679182"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 5
+          "impressions": 3,
+          "ctr": 0.3333333333333333,
+          "position": 66.33333333333333
         },
         {
           "keys": [
@@ -565,15 +556,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 6
-        },
-        {
-          "keys": [
-            "3285623718"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 9
         },
         {
           "keys": [
@@ -694,12 +676,30 @@
         },
         {
           "keys": [
-            "ai net consultant karachi"
+            "aboard evaluation near me"
           ],
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 37
+          "position": 10
+        },
+        {
+          "keys": [
+            "absent nest near me"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "keys": [
+            "absorbed consul near me"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
         }
       ],
       "top_pages": [
@@ -708,63 +708,54 @@
             "https://www.evernestconsultants.com/"
           ],
           "clicks": 52,
-          "impressions": 642,
-          "ctr": 0.08099688473520249,
-          "position": 6.626168224299065
+          "impressions": 644,
+          "ctr": 0.08074534161490683,
+          "position": 6.746894409937888
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/contact"
           ],
-          "clicks": 15,
-          "impressions": 5567,
-          "ctr": 0.0026944494341656186,
-          "position": 6.329800610741872
+          "clicks": 12,
+          "impressions": 5312,
+          "ctr": 0.002259036144578313,
+          "position": 6.369917168674699
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/success-stories"
           ],
           "clicks": 4,
-          "impressions": 127,
-          "ctr": 0.031496062992125984,
-          "position": 8.826771653543307
+          "impressions": 131,
+          "ctr": 0.030534351145038167,
+          "position": 9.122137404580153
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/about/sir-raza"
           ],
           "clicks": 3,
-          "impressions": 10,
-          "ctr": 0.3,
-          "position": 7.6
+          "impressions": 11,
+          "ctr": 0.2727272727272727,
+          "position": 7.545454545454546
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/b2b-partnerships"
           ],
           "clicks": 2,
-          "impressions": 39,
-          "ctr": 0.05128205128205128,
-          "position": 11.205128205128204
-        },
-        {
-          "keys": [
-            "https://www.evernestconsultants.com/immigration/usa-work-permit"
-          ],
-          "clicks": 1,
-          "impressions": 7,
-          "ctr": 0.14285714285714285,
-          "position": 10.285714285714286
+          "impressions": 40,
+          "ctr": 0.05,
+          "position": 12.3
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/privacy-policy"
           ],
           "clicks": 1,
-          "impressions": 17,
-          "ctr": 0.058823529411764705,
-          "position": 7.882352941176471
+          "impressions": 19,
+          "ctr": 0.05263157894736842,
+          "position": 7.684210526315789
         },
         {
           "keys": [
@@ -777,30 +768,48 @@
         },
         {
           "keys": [
+            "https://www.evernestconsultants.com/study-visa-consultants-karachi"
+          ],
+          "clicks": 1,
+          "impressions": 400,
+          "ctr": 0.0025,
+          "position": 33.74
+        },
+        {
+          "keys": [
             "https://www.evernestconsultants.com/study-visas"
           ],
           "clicks": 1,
-          "impressions": 173,
-          "ctr": 0.005780346820809248,
-          "position": 12.254335260115607
+          "impressions": 168,
+          "ctr": 0.005952380952380952,
+          "position": 12.327380952380953
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas/canada"
           ],
           "clicks": 1,
-          "impressions": 28,
-          "ctr": 0.03571428571428571,
-          "position": 17.607142857142858
+          "impressions": 24,
+          "ctr": 0.041666666666666664,
+          "position": 16.166666666666664
+        },
+        {
+          "keys": [
+            "https://www.evernestconsultants.com/study-visas/georgia"
+          ],
+          "clicks": 1,
+          "impressions": 29,
+          "ctr": 0.034482758620689655,
+          "position": 16.344827586206897
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/about/credentials"
           ],
           "clicks": 0,
-          "impressions": 24,
+          "impressions": 23,
           "ctr": 0,
-          "position": 10.375
+          "position": 17.391304347826086
         },
         {
           "keys": [
@@ -809,34 +818,25 @@
           "clicks": 0,
           "impressions": 22,
           "ctr": 0,
-          "position": 6.590909090909091
-        },
-        {
-          "keys": [
-            "https://www.evernestconsultants.com/immigration/australia/skilled-visas"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 3
+          "position": 6.2727272727272725
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/immigration/european-union"
           ],
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 17,
           "ctr": 0,
-          "position": 10
+          "position": 9.882352941176471
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/immigration/express-entry"
           ],
           "clicks": 0,
-          "impressions": 25,
+          "impressions": 28,
           "ctr": 0,
-          "position": 11.36
+          "position": 22.571428571428573
         },
         {
           "keys": [
@@ -852,9 +852,9 @@
             "https://www.evernestconsultants.com/immigration/new-zealand"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 5,
           "ctr": 0,
-          "position": 12.75
+          "position": 12
         },
         {
           "keys": [
@@ -863,34 +863,34 @@
           "clicks": 0,
           "impressions": 20,
           "ctr": 0,
-          "position": 22.95
+          "position": 24.5
+        },
+        {
+          "keys": [
+            "https://www.evernestconsultants.com/immigration/usa-work-permit"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 9.5
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/resources"
           ],
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 23,
           "ctr": 0,
-          "position": 17.238095238095237
+          "position": 16.347826086956523
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/resources/country-comparison"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 11,
           "ctr": 0,
-          "position": 9.428571428571429
-        },
-        {
-          "keys": [
-            "https://www.evernestconsultants.com/study-visa-consultants-karachi"
-          ],
-          "clicks": 0,
-          "impressions": 391,
-          "ctr": 0,
-          "position": 33.77493606138108
+          "position": 9.454545454545455
         },
         {
           "keys": [
@@ -906,27 +906,27 @@
             "https://www.evernestconsultants.com/study-visas/cyprus"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 33.26315789473684
+          "position": 37.611111111111114
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas/finland"
           ],
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 16,
           "ctr": 0,
-          "position": 9.428571428571429
+          "position": 9.9375
         },
         {
           "keys": [
             "https://www.evernestconsultants.com/study-visas/france"
           ],
           "clicks": 0,
-          "impressions": 87,
+          "impressions": 76,
           "ctr": 0,
-          "position": 27.183908045977013
+          "position": 30.38157894736842
         }
       ]
     }
